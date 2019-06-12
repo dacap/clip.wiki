@@ -50,6 +50,7 @@ several projects that we've found using it so far:
 * [Cross-Platform-Pass-Man](https://github.com/Kerndog73/Cross-Platform-Pass-Man): A cross platform command-line password manager (can copy a password into the clipboard)
 * [MoCkErY](https://github.com/LumiumEngine/MoCkErY): Gets the clipboard text (e.g. `Something like this`), changes the case of each letter (e.g. `SoMeThInG LiKe ThIs`), and replaces the clipboard text
 * [node-native-clip](https://github.com/PepsRyuu/node-native-clip): A node.js wrapper
+* [passtis](https://github.com/xavi-b/passtis/): ncurses password manager
 * [RadioStream](https://github.com/khrynczenko/RadioStream): Simple, fast and light-weight radio player for desktop. Can copy different fields  into the clipboard (song title, station name, URL)
 * [rust-clip-sys](https://github.com/SpiralP/rust-clip-sys): A rust wrapper
 * [Shellextcopypath](https://github.com/Haek00/Shellextcopypath): A Windows Explorer extensions to copy the full path of a set of file items
