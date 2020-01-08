@@ -44,6 +44,7 @@ The `clip` library was developed mainly for
 [Aseprite](https://github.com/aseprite/aseprite), but there are
 several projects that we've found using it so far:
 
+* [agsimgui](https://github.com/ericoporto/agsimgui): Dear ImGui plugin for Adventure Game Studio
 * [Blueberry](https://github.com/lotziko/Blueberry): Includes a C# (CLR) wrapper
 * [clipboard-helper](https://github.com/lunu-bounir/clipboard-helper): A helper utility to copy text into the clipboard used by a [Clipboard History Manager](https://add0n.com/clipboard-manager.html) extension
 * [clipboard-uploader](https://github.com/FernandoVelcic/clipboard-uploader): Uploads the clipboard content into pastebin and imageshack
