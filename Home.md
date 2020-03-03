@@ -55,3 +55,4 @@ several projects that we've found using it so far:
 * [RadioStream](https://github.com/khrynczenko/RadioStream): Simple, fast and light-weight radio player for desktop. Can copy different fields  into the clipboard (song title, station name, URL)
 * [rust-clip-sys](https://github.com/SpiralP/rust-clip-sys): A rust wrapper
 * [Shellextcopypath](https://github.com/Haek00/Shellextcopypath): A Windows Explorer extensions to copy the full path of a set of file items
+* [tev](https://github.com/Tom94/tev): High dynamic range (HDR) image comparison tool for graphics people with an emphasis on OpenEXR images
