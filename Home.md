@@ -2,7 +2,7 @@
 
 ## Documentation
 
-Check the [API reference](API.md).
+Check the [API reference](API).
 
 ## How to use it?
 
