@@ -1,5 +1,9 @@
 # Clip Library
 
+## Documentation
+
+Check the [API reference](API.md).
+
 ## How to use it?
 
 You can add a submodule into your git repository:
