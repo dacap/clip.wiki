@@ -115,21 +115,30 @@ format image_format();
 ## ErrorCode enum
 
 ```c++
-enum class ErrorCode {
-  CannotLock,
-  ImageNotSupported,
-};
+enum class ErrorCode;
 ```
 
-## get_error_handler()
+### ErrorCode::CannotLock
+
+Happens when the clipboard cannot be locked because other application
+has it locked. It shouldn't be common but can happen, mainly on
+Windows if a buggy app locks the clipboard for a long period of time
+to update its content.
+
+### ErrorCode::ImageNotSupported
+
+Happens when on macOS if the image in the pasteboard has a format that
+is not supported/not recognized (plannar or
+[NSFloatingPointSamplesBitmapFormat](https://developer.apple.com/documentation/appkit/nsfloatingpointsamplesbitmapformat)),
+or on Windows this can happen if the given
+`image_spec::bits_per_pixel` is not supported.
+
+## error_handler
 
 ```c++
+typedef void (*error_handler)(ErrorCode code);
+
 error_handler get_error_handler();
-```
-
-## set_error_handler()
-
-```c++
 void set_error_handler(error_handler f);
 ```
 
