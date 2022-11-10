@@ -90,6 +90,10 @@ bool set_image(const image& img);
 typedef size_t format;
 ```
 
+A number which indicates the format of the clipboard data. You cannot
+make any assumption about this number and it depends on the specific
+platform.
+
 ## empty_format()
 
 ```c++
@@ -139,6 +143,21 @@ Set of functions to handle custom user data, and lock/unlock the
 clipboard manually to do several operations atomically.
 
 ## register_format()
+
+```c++
+format register_format(const std::string& name);
+```
+
+Registers a new clipboard format which you can identify between
+different instances of your application. It's recommended to use an
+unique `name` for your format (e.g. `com.mydomain.MyApp.MyFormat`).
+
+On Windows: It returns [empty_format()](#empty_format) in case that
+the format cannot be registered. Windows has a limited number of
+custom formats (values in the range 0xC000 through 0xFFFF), but it's
+not common to reach that limit. More info in
+[RegisterClipboardFormatA](https://docs.microsoft.com/en-us/windows/win32/api/winuser/nf-winuser-registerclipboardformata)
+documentation.
 
 ## lock class
 
