@@ -1,6 +1,14 @@
 # Clip Library API reference
 
-The clip library includes a set of APIs:
+The clip library lives in the clip namespace:
+
+```c++
+namespace clip {
+  ... all functions and types listed in this document are here ...
+}
+```
+
+And it includes a set of APIs:
 
 * [High-level API](#high-level-api): To do operations in just one
   function call
